@@ -46,3 +46,5 @@ while True:
     
 #printing the goodbye message
 print("Thank you for using the Fake News Headline Generator!")
+
+print("Goodbye!")
